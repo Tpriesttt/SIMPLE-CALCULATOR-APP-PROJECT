@@ -1,0 +1,115 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+/* Background Page */
+body {
+  background-color: #f2f2f2;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Calculator */
+.calculator {
+  background-color: #242530;
+  padding: 20px;
+  width: 350px;
+}
+
+/* Display */
+.calculator-display {
+  width: 100%;
+  height: 70px;
+  background-color: #3a3f77;
+  border: none;
+  border-radius: 20px;
+  color: #ffffff;
+  font-size: 32px;
+  font-weight: 400;
+  text-align: right;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+/* Buttons Grid */
+.calculator-buttons {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.calculator-buttons button {
+  height: 50px;
+  border: none;
+  font-size: 24px;
+  font-weight: 400px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.calculator-buttons button[data-value] {
+  background-color: #404258; /* lighter than before */
+  color: #ffffff;
+  border-radius: 12px;
+}
+
+/* Operator Buttons */
+.calculator-buttons button[data-value="+"],
+.calculator-buttons button[data-value="-"],
+.calculator-buttons button[data-value="*"],
+.calculator-buttons button[data-value="/"],
+.calculator-buttons button[data-value="%"],
+.calculator-buttons button[data-value="^"] {
+  background-color: #f49d1a;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+/* Special Buttons */
+#backspace {
+  background-color: #404258;
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+#clear {
+  background-color: #f49d1a;
+  color: #ffffff;
+  border-radius: 50%;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+#equals {
+  background-color: #b2b2b2;
+  color: #000;
+  border-radius: 100%;
+  font-size: 28px;
+  font-weight: 400;
+}
+
+/* Animation Effect */
+.calculator-buttons button:active {
+  transform: scale(0.97);
+}
+
+/* History Section (Hidden) */
+.history {
+  display: none;
+}
+
+/* Responsive Settings */
+@media (max-width: 400px) {
+  .calculator {
+    width: 90%;
+  }
+}
